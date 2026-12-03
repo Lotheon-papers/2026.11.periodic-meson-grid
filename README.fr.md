@@ -1,5 +1,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24280415.svg)](https://doi.org/10.5281/zenodo.24280415)
 
+[English](README.md) | Français
+
 # Tests de proximité à une grille périodique
 
 **Document de travail méthodologique — version du 16 novembre 2026.**
